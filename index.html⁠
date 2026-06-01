@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FashionFlow 自动化控制台</title>
+</head>
+<body>
+    <div style="text-align: center; margin-top: 50px; font-family: sans-serif;">
+        <h2>FashionFlow 自动化发布控制台 (Beta)</h2>
+        <p>当前状态：等待操作...</p >
+        
+        <!-- 按钮 1：用于演示登录授权 -->
+        <button onclick="alert('即将跳转至 TikTok 官方授权页...')" style="padding: 10px 20px; font-size: 16px; background-color: #fe2c55; color: white; border: none; border-radius: 5px; cursor: pointer; margin-right: 10px;">
+            1. 通过 TikTok 登录授权
+        </button>
+
+        <!-- 按钮 2：用于演示触发工作流 -->
+        <button onclick="alert('后端工作流已触发，正在处理视频并推送至 TikTok API...')" style="padding: 10px 20px; font-size: 16px; background-color: #25f4ee; color: black; border: none; border-radius: 5px; cursor: pointer;">
+            2. 执行自动化发布 (Japan Market)
+        </button>
+    </div>
+</body>
+</html>
